@@ -1,114 +1,211 @@
 {
-  "shoes": {
-    "U": {
-      "maxHeat": 8,
-      "targetWet": 2,
-      "wet": [
-        4,
-        7
-      ],
-      "readyBy": 10
+  "power": {
+    "limit": 6,
+    "reserve": 1
+  },
+  "films": {
+    "L": {
+      "startup": 4,
+      "run": 2
     },
-    "V": {
-      "maxHeat": 18,
-      "targetWet": 2,
-      "wet": [
-        4,
-        5
-      ],
-      "readyBy": 8
+    "R": {
+      "startup": 4,
+      "run": 2
     }
   },
-  "airModes": {
-    "M": {
-      "shared": true,
-      "heatPerTick": 3
+  "modes": {
+    "desk": {
+      "eyes": 1,
+      "viewMin": 4,
+      "flareMax": 1,
+      "spanMin": 2
     },
-    "X": {
-      "shared": false,
-      "heatPerTick": 1
+    "demo": {
+      "eyes": 2,
+      "viewMin": 5,
+      "flareMax": 1,
+      "spanMin": 3
     }
   },
   "events": [
     {
-      "device": "M",
-      "kind": "heat",
-      "shoe": "U",
+      "device": "L",
+      "kind": "cmd",
       "fit": 1,
-      "units": [
+      "at": 1
+    },
+    {
+      "device": "L",
+      "kind": "drive",
+      "fit": 1,
+      "span": [
+        2,
+        6
+      ],
+      "current": [
+        2,
+        2
+      ]
+    },
+    {
+      "device": "L",
+      "kind": "optic",
+      "fit": 1,
+      "span": [
+        2,
+        5
+      ],
+      "angles": [
+        0,
+        1
+      ],
+      "view": [
         5,
         6
       ],
+      "flare": [
+        0,
+        1
+      ]
+    },
+    {
+      "device": "R",
+      "kind": "optic",
+      "fit": 1,
       "span": [
-        1,
+        2,
+        5
+      ],
+      "angles": [
+        0,
+        1
+      ],
+      "view": [
+        6,
+        7
+      ],
+      "flare": [
+        2,
         3
       ]
     },
     {
-      "device": "M",
-      "kind": "mixed",
-      "span": [
-        2,
-        4
-      ],
-      "humidity": [
-        1,
-        2
-      ]
-    },
-    {
-      "device": "cab",
-      "kind": "open",
-      "at": 4,
-      "intro": [
-        0,
-        2
-      ]
-    },
-    {
-      "device": "cab",
-      "kind": "moved",
-      "shoe": "U",
-      "from": "upper",
-      "to": "side",
+      "device": "R",
+      "kind": "replace",
       "fit": 2,
       "at": 5
     },
     {
-      "device": "upper",
-      "kind": "local",
-      "shoe": "U",
+      "device": "R",
+      "kind": "optic",
       "fit": 1,
-      "humidity": [
-        1,
-        2
+      "span": [
+        4,
+        5
       ],
-      "at": 3,
+      "angles": [
+        0,
+        1
+      ],
+      "view": [
+        5,
+        6
+      ],
+      "flare": [
+        0,
+        1
+      ],
       "received": 6
     },
     {
-      "device": "lower",
-      "kind": "local",
-      "shoe": "V",
+      "device": "L",
+      "kind": "drive",
       "fit": 1,
-      "humidity": [
-        1,
-        1
+      "span": [
+        6,
+        7
       ],
-      "at": 6
+      "current": [
+        0,
+        0
+      ]
     }
   ],
-  "offers": [
+  "lesson": {
+    "at": 5,
+    "end": 12,
+    "angles": [
+      0,
+      1
+    ],
+    "requested": "demo"
+  },
+  "choices": [
     {
-      "room": "side",
-      "kind": "local",
-      "cost": 1
+      "kind": "alternate"
     },
     {
-      "room": "side",
-      "kind": "air-X",
-      "cost": 2
+      "kind": "single-eye"
+    },
+    {
+      "kind": "wait-recheck"
     }
   ],
-  "budget": 2
+  "later": [
+    {
+      "device": "R",
+      "kind": "drive",
+      "fit": 2,
+      "span": [
+        7,
+        8
+      ],
+      "current": [
+        4,
+        4
+      ]
+    },
+    {
+      "device": "R",
+      "kind": "optic",
+      "fit": 2,
+      "span": [
+        8,
+        11
+      ],
+      "angles": [
+        0,
+        1
+      ],
+      "view": [
+        5,
+        5
+      ],
+      "flare": [
+        0,
+        0
+      ]
+    },
+    {
+      "device": "L",
+      "kind": "optic",
+      "fit": 1,
+      "span": [
+        8,
+        11
+      ],
+      "angles": [
+        0,
+        1
+      ],
+      "view": [
+        5,
+        5
+      ],
+      "flare": [
+        0,
+        0
+      ]
+    }
+  ]
 }

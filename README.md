@@ -1,10 +1,10 @@
-# 雪鞋烘干柜的材料暴露与实测干燥交付
+# 分区雪镜的雾膜消退判定与低电流切换
 
 fixtures/program.txt 保存源声明或示例规程。fixtures/records.json 保存与之对应的合成工位或业务记录。
 
 ## 交换约定
 
-humidity 表示预计的剩余水分范围。mixed 是混合排风观测。local 证舱内测点。heat 为实际分层暴露。移位后仍继承 shoe 身份的累计暴露。
+view 为有效透射区间，flare 为图样亮斑干扰量。clear 合同需指定角度、图样及连续观测长度。drive 表示实有电流。cmd 只为下发。
 
 ## 读取资料
 
