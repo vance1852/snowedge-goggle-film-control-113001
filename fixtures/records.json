@@ -1,0 +1,114 @@
+{
+  "shoes": {
+    "U": {
+      "maxHeat": 8,
+      "targetWet": 2,
+      "wet": [
+        4,
+        7
+      ],
+      "readyBy": 10
+    },
+    "V": {
+      "maxHeat": 18,
+      "targetWet": 2,
+      "wet": [
+        4,
+        5
+      ],
+      "readyBy": 8
+    }
+  },
+  "airModes": {
+    "M": {
+      "shared": true,
+      "heatPerTick": 3
+    },
+    "X": {
+      "shared": false,
+      "heatPerTick": 1
+    }
+  },
+  "events": [
+    {
+      "device": "M",
+      "kind": "heat",
+      "shoe": "U",
+      "fit": 1,
+      "units": [
+        5,
+        6
+      ],
+      "span": [
+        1,
+        3
+      ]
+    },
+    {
+      "device": "M",
+      "kind": "mixed",
+      "span": [
+        2,
+        4
+      ],
+      "humidity": [
+        1,
+        2
+      ]
+    },
+    {
+      "device": "cab",
+      "kind": "open",
+      "at": 4,
+      "intro": [
+        0,
+        2
+      ]
+    },
+    {
+      "device": "cab",
+      "kind": "moved",
+      "shoe": "U",
+      "from": "upper",
+      "to": "side",
+      "fit": 2,
+      "at": 5
+    },
+    {
+      "device": "upper",
+      "kind": "local",
+      "shoe": "U",
+      "fit": 1,
+      "humidity": [
+        1,
+        2
+      ],
+      "at": 3,
+      "received": 6
+    },
+    {
+      "device": "lower",
+      "kind": "local",
+      "shoe": "V",
+      "fit": 1,
+      "humidity": [
+        1,
+        1
+      ],
+      "at": 6
+    }
+  ],
+  "offers": [
+    {
+      "room": "side",
+      "kind": "local",
+      "cost": 1
+    },
+    {
+      "room": "side",
+      "kind": "air-X",
+      "cost": 2
+    }
+  ],
+  "budget": 2
+}
